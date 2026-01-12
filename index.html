@@ -15,6 +15,9 @@
             --gs-black: #1a1a1a;
             --gs-gray: #555555;
             --gs-light-gray: #f4f4f4;
+            --gs-alert-bg: #fff3cd;
+            --gs-alert-border: #ffeeba;
+            --gs-alert-text: #856404;
         }
 
         body {
@@ -29,7 +32,7 @@
 
         
         h1, h2, h3, h4 {
-            font-family: 'Playfair Display', Georgia, serif; /* GS Serif lookalike */
+            font-family: 'Playfair Display', Georgia, serif; 
             font-weight: 400;
             margin-top: 0;
             letter-spacing: 0.5px;
@@ -94,7 +97,7 @@
             margin: 0 auto;
             padding: 40px;
             display: grid;
-            grid-template-columns: 300px 1fr; /* Sidebar layout */
+            grid-template-columns: 300px 1fr; 
             gap: 60px;
         }
 
@@ -184,6 +187,27 @@
             color: #666;
         }
 
+        
+        .gpa-alert-box {
+            background-color: var(--gs-alert-bg);
+            border: 1px solid var(--gs-alert-border);
+            color: var(--gs-alert-text);
+            padding: 15px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            margin-top: 15px;
+            line-height: 1.4;
+        }
+
+        .gpa-screenshot {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin-top: 10px;
+            border: 1px solid #ccc;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
     </style>
 </head>
 <body>
@@ -240,6 +264,15 @@
                     <em>Expected Graduation: May 2026</em><br>
                     GPA: 3.2
                 </p>
+
+                <div class="gpa-alert-box">
+                    <strong>IMPORTANT NOTE ON APPLICATION:</strong><br>
+                    The online application GPA dropdown skipped 3.2, so I was forced to select 3.3. My actual GPA is 3.2 as displayed on my resume.
+                    <br><br>
+                    <strong>PROOF:</strong>
+                    <br>
+                    <img src="gpa_screenshot.png" alt="Screenshot showing 3.2 is missing from the dropdown menu" class="gpa-screenshot">
+                </div>
                 <p style="font-size: 0.9rem; margin-top: 15px;">
                     <strong>Relevant Coursework:</strong><br>
                     Enterprise Programming, Mainframe Concepts (COBOL), Object Oriented Programming, Database Applications (SQL), Business Statistics.
